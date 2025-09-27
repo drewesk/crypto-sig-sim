@@ -1,0 +1,2 @@
+# Crypto experiment dependencies
+pycryptodome>=3.19.0
